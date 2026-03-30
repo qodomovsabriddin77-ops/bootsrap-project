@@ -1,0 +1,12 @@
+@media (min-width:1400px){
+    .container{
+        max-width: 1140px;
+    }
+}
+.navbar-light .navbar-nav .nav-link.active,
+.navbar-light .navbar-nav .nav-link{
+    font-family: "Montserrat";
+    font-weight: 500;
+    font-size: 14px;
+    padding: 10px 20px;
+}
